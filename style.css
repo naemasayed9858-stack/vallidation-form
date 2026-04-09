@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+background-color: #fff;
+--colorform:#eee;
+--logoform: red;
+--labelcolor:#000000;
+--boxshadow: rgb(106, 103, 103);
+--bgcbtn:#a7a4a443;
+--borderbtn:red;
+--colorbtn: red;
+}
+body.dark_mood {
+background-color: #1e1e1e;
+--colorform:#777777;
+--logoform: rgb(255, 79, 79);
+--labelcolor:#ffffff;
+--boxshadow: rgb(223, 218, 218);
+--bgcbtn:#f9f5f543;
+--borderbtn:rgb(199, 199, 218);
+--colorbtn: rgb(255, 255, 255);
+}
+.form {
+    background-color: var(--colorform);
+    text-align: center;
+    max-width: 400px;
+    position: relative;
+    border-radius: 20px;
+    top: 200px;
+    left: 35%;
+    padding: 20px;
+    box-shadow: 0 0 10px 1px var(--boxshadow);
+}
+h2 {
+    color:var(--logoform);
+    padding-bottom: 19px;
+    font-size: 1.9em;
+}
+input {
+
+    border: 0;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+label {
+    font-size: 1.2em;
+    padding: 20px;
+    color: var(--labelcolor);
+}
+ .btn {
+   padding: 10px;
+   background-color:var(--bgcbtn);
+   border: 1px solid var(--borderbtn);
+   color:var(--colorbtn);
+   font-weight: bold;
+   cursor: pointer;
+   font-size: 1.2em;
+   border-radius: 10px;
+}
+ .toogle-dark {
+    padding: 5px;
+    border: none;
+    background-color: #d7dbda94;
+    border-radius: 40%;
+    box-shadow: 0 0 6px 1px  #3f8f7b94;
+    position: absolute;
+    right: 30px;
+    top: 30px;
+    cursor: pointer;
+}
+span {
+    padding: 7px;
+    display: inline-block;
+    border-radius: 20px;  
+}
+
+
+
+
+
+
+
+
+
+
